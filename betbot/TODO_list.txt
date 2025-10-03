@@ -1,0 +1,4 @@
+create a web scrapper so i can get more info 
+
+
+abandoned for now. if i do come back, make the elo system work...
